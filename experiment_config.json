@@ -1,0 +1,42 @@
+{
+  "experiment_name": "cucumber_phase1",
+  "crop": "cucumber",
+  "cultivar": "",
+  "seed_lot": "",
+  "operator": "",
+  "host": "http://10.121.34.186",
+  "duration_days": 14,
+  "light_hours": 16,
+  "target_par": 175.0,
+  "far_red_ratio": 0.05,
+  "rotation_seed": 20261108,
+  "calibration_session": "initial_geometry",
+  "meter_details": "",
+  "geometry_notes": "",
+  "grid_points": 9,
+  "calibration_percentages": [10, 25, 50, 75, 100],
+  "warmup_seconds": 60,
+  "poll_seconds": 30,
+  "max_clock_gap_seconds": 90,
+  "max_transition_delay_seconds": 30,
+  "tolerances_reviewed": false,
+  "independent_benches_verified": false,
+  "tolerances": {
+    "par_relative": 0.05,
+    "fraction_absolute": 0.02,
+    "far_red_relative": 0.10,
+    "spatial_cv": 0.10,
+    "additivity_relative": 0.05,
+    "dark_par_max": 1.0,
+    "dark_far_red_max": 0.5,
+    "far_red_par_leak_max": 1.0
+  },
+  "benches": [
+    {"bench": "B1", "lamp_id": 1, "serial": 233003, "address": 1, "height_cm": null},
+    {"bench": "B2", "lamp_id": 2, "serial": null, "address": null, "height_cm": null},
+    {"bench": "B3", "lamp_id": 3, "serial": null, "address": null, "height_cm": null},
+    {"bench": "B4", "lamp_id": 4, "serial": null, "address": null, "height_cm": null},
+    {"bench": "B5", "lamp_id": 5, "serial": null, "address": null, "height_cm": null},
+    {"bench": "B6", "lamp_id": 6, "serial": null, "address": null, "height_cm": null}
+  ]
+}

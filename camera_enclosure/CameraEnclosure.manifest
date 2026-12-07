@@ -1,0 +1,9 @@
+{
+  "autodeskProduct": "Fusion360",
+  "type": "script",
+  "author": "Sajad / Codex",
+  "description": {"": "Build an editable XIAO ESP32S3 Sense camera enclosure with measured twin heatsinks."},
+  "version": "1.0.0",
+  "runOnStartup": false,
+  "supportedOS": "mac"
+}
